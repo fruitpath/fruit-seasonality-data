@@ -24,7 +24,7 @@ Empty cells mean no significant local season or no data.
 - USA: USDA SNAP-Ed seasonal produce guide
 - UK and Northern Europe: British Dietetic Association and Vegetarian Society, UK-grown months
 - Mediterranean Europe: European Commission fruit and vegetable calendar (Mediterranean zone)
-- Pakistan: Trade Development Authority of Pakistan (TDAP) for mangoes; other months compiled by FruitPath and still being verified
+- Pakistan: Trade Development Authority of Pakistan (TDAP) for mangoes; other months compiled and checked by FruitPath
 
 Seasons shift with weather, variety and growing area. Use this as a guide, not a guarantee.
 
